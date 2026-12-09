@@ -35,11 +35,11 @@ Put one user in one group. Right-click the user → **Add to a group**. `jmatthe
 
 The finished groups in the `Users` container:
 
-![SG-RHEL-L1, SG-RHEL-L2, and SG-RHEL-L3 in the Users container](images/aduc-users-and-groups.png)
+![SG-RHEL-L1, SG-RHEL-L2, and SG-RHEL-L3 in the Users container](aduc-users-and-groups.png)
 
 Membership on each group:
 
-![jmatthers in SG-RHEL-L1, jbloggs in SG-RHEL-L2, lbirch in SG-RHEL-L3](images/sg-rhel-members.png)
+![jmatthers in SG-RHEL-L1, jbloggs in SG-RHEL-L2, lbirch in SG-RHEL-L3](sg-rhel-members.png)
 
 Leave those three users out of Domain Admins, Enterprise Admins, Administrators, and Schema Admins. The domain Administrator account stays the break-glass account for Windows. It does not go in these groups.
 
